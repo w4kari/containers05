@@ -307,14 +307,20 @@ DirectoryIndex index.php index.html
 
 В ходе лабораторной работы был создан Docker-образ для запуска сайта WordPress на базе Apache HTTP Server, PHP и MariaDB. Были извлечены и изменены конфигурационные файлы Apache, PHP и MariaDB, настроен запуск сервисов через Supervisor, а также выполнена установка и настройка WordPress.
 
-В процессе работы были получены практические навыки:
-
-* создания и настройки `Dockerfile`;
-* работы с конфигурацией Apache, PHP и MariaDB;
-* копирования файлов из контейнера и обратно;
-* настройки WordPress;
-* проверки работы контейнера и веб-приложения.
+В процессе работы были получены практические навыки: создания и настройки `Dockerfile`; работы с конфигурацией Apache, PHP и MariaDB; копирования файлов из контейнера и обратно; настройки WordPress; проверки работы контейнера и веб-приложения.
 
 Итогом работы стал контейнер, в котором запускается сайт WordPress, доступный через браузер.
 
+---
+
+## Библиография
+
+1. Курс Moodle "Контейнеризация и Виртуализация"  
+   [https://elearning.usm.md/course/view.php?id=6806](https://elearning.usm.md/course/view.php?id=6806)
+2. Редактирование wp-config.php  
+   [https://ru.wordpress.org/support/article/editing-wp-config-php/](https://ru.wordpress.org/support/article/editing-wp-config-php/)
+3. Мониторинг Supervisord: Упрощение контроля над процессами  
+   [https://habr.com/ru/articles/815479/](https://habr.com/ru/articles/815479/)
+4. Вопрос по поводу DirectoryIndex в конфигурации  
+   [https://ospanel.io/forum/viewtopic.php?t=866](https://ospanel.io/forum/viewtopic.php?t=866)
 ---
